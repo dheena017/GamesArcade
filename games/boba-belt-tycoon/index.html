@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Boba Belt Tycoon</title>
+    <meta name="description" content="Run a neon bubble tea factory: three belts, eight machines, twenty recipes and a night market festival." />
+    <meta name="theme-color" content="#09090b" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M20 2l-3 9' stroke='%23ec4899' stroke-width='3' stroke-linecap='round'/%3E%3Cpath d='M6 9h20l-3 21H9z' fill='%23d8a878' stroke='%2322d3ee' stroke-width='2'/%3E%3Cg fill='%23281a18'%3E%3Ccircle cx='12' cy='26' r='2.2'/%3E%3Ccircle cx='17' cy='26' r='2.2'/%3E%3Ccircle cx='21' cy='25' r='2.2'/%3E%3Ccircle cx='14' cy='22' r='2.2'/%3E%3Ccircle cx='19' cy='21.5' r='2.2'/%3E%3C/g%3E%3C/svg%3E" />
+    <style>html,body{margin:0;background:#09090b}</style>
+    <!-- boot:start -->
+    <style>
+      #boot{position:fixed;inset:0;z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding:24px;box-sizing:border-box;background:#0d0d18;color:#eceef6;font:600 17px/1.4 system-ui,'Segoe UI',sans-serif;text-align:center;transition:opacity .38s}
+      #boot.boot-bye{opacity:0;pointer-events:none}
+      #boot svg{width:min(300px,70vw);height:auto}
+      #boot strong{font-size:clamp(28px,5vw,42px);line-height:1.1;font-weight:800}
+      #boot .bar{width:min(300px,70vw);height:14px;border-radius:7px;background:#2a2a3e;overflow:hidden}
+      #boot .bar i{display:block;height:100%;width:100%;border-radius:7px;background:#22d3ee;transform-origin:0 50%;animation:boot-fill 7s cubic-bezier(.1,.7,.3,1) both}
+      #boot.boot-full .bar i{animation:none;transform:none}
+      @keyframes boot-fill{from{transform:scaleX(.03)}to{transform:scaleX(.92)}}
+      #boot .tea{animation:tea 3s ease-out both}@keyframes tea{from{transform:translateY(100px)}}#boot .p{animation:pearl .7s cubic-bezier(.3,0,.6,1) both}#boot .b{animation-delay:.25s}#boot .c{animation-delay:.5s}@keyframes pearl{from{transform:translateY(-120px);opacity:0}}
+      @media (prefers-reduced-motion:reduce){#boot svg *{animation:none!important}}
+    </style>
+    <!-- boot:end -->
+    <script type="module" crossorigin src="./assets/index-CSOqpVt3.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CNkBhNy1.css">
+  </head>
+  <body>
+    <!-- boot:start -->
+    <div id="boot" role="status" aria-label="Boba Belt Tycoon is loading">
+      <svg viewBox="0 0 300 180" aria-hidden="true"><path d="M176 6l-14 58" stroke="#f472b6" stroke-width="10" stroke-linecap="round"/><path d="M100 60h100l-14 108a8 8 0 0 1-8 7h-56a8 8 0 0 1-8-7z" fill="#26263a"/><g clip-path="url(#c)"><rect class="tea" x="96" y="66" width="110" height="112" fill="#c98f5e"/></g><clipPath id="c"><path d="M104 64h92l-13 103a6 6 0 0 1-6 5h-54a6 6 0 0 1-6-5z"/></clipPath><g fill="#1b1016"><circle class="p" cx="126" cy="160" r="8"/><circle class="p b" cx="145" cy="162" r="8"/><circle class="p c" cx="164" cy="160" r="8"/><circle class="p b" cx="136" cy="146" r="8"/><circle class="p c" cx="155" cy="147" r="8"/></g><rect x="90" y="50" width="120" height="14" rx="7" fill="#22d3ee"/></svg>
+      <strong>Boba Belt Tycoon</strong>
+      <div class="bar"><i></i></div>
+      <span>Cooking the first pearls</span>
+    </div>
+    <!-- boot:end -->
+    <div id="root"></div>
+  </body>
+</html>

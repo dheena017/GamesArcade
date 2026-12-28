@@ -38,6 +38,9 @@ foreach ($g in $games) {
   } finally {
     Pop-Location
   }
+  if (Test-Path (Join-Path $dst ".git")) {
+    Remove-Item -Recurse -Force (Join-Path $dst ".git")
+  }
   if ($g.cover) {
     $coverSrc = Join-Path $src $g.cover
     if (Test-Path $coverSrc) {

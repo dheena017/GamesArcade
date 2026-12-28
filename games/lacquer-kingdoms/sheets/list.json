@@ -1,0 +1,10 @@
+{
+  "sheets": [
+    "people",
+    "places",
+    "nature",
+    "ships"
+  ],
+  "scale": 1.5,
+  "tile": 40
+}

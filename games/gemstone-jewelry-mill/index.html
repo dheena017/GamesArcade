@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Gemstone & Jewelry Mill</title>
+    <meta name="description" content="Cut geodes, sort rare gems with an X-ray crane and build a jewelry mill that reaches orbit." />
+    <meta name="theme-color" content="#09090b" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2309090b'/%3E%3Cpath d='M9 7h14l5 7-12 13L4 14z' fill='%232563eb'/%3E%3Cpath d='M9 7h14l-7 7zM4 14h24L16 27z' fill='%2360a5fa' fill-opacity='.7'/%3E%3C/svg%3E" />
+    <style>
+      html,body{margin:0;height:100%;background:#09090b}
+      #boot{position:fixed;inset:0;display:grid;place-content:center;justify-items:center;gap:20px;color:#e5e7eb;font:600 16px 'Segoe UI',sans-serif}
+      #boot svg{width:90px;animation:boot 1.6s ease-in-out infinite}#boot button{display:none;padding:10px 22px;border:1px solid #60a5fa;border-radius:4px;background:#2563eb;color:#fff;font:inherit;cursor:pointer}
+      #boot.fail button{display:block}#boot.fail svg{animation:none;opacity:.4}
+      @keyframes boot{50%{transform:scale(1.08)}}
+    </style>
+    <script type="module" crossorigin src="./assets/index-Da3d7LV1.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-D3_aF1Kb.css">
+  </head>
+  <body>
+    <div id="root"></div>
+    <div id="boot">
+      <svg viewBox="0 0 32 28" aria-hidden="true"><path d="M8 2h16l7 8-15 17L1 10z" fill="#2563eb"/><path d="M8 2h16l-8 8z" fill="#dbeafe"/><path d="M1 10h15L8 2z" fill="#60a5fa"/><path d="M31 10H16l8-8z" fill="#3b82f6"/><path d="M10 10h12l-6 17z" fill="#93c5fd"/></svg>
+      <span>Loading</span>
+      <button type="button" onclick="location.reload()">Try again</button>
+    </div>
+    <script>
+      // Shows a way out when a part of the game cannot be downloaded.
+      addEventListener('error', function (e) { var b = document.getElementById('boot'), t = e.target; if (b && t && (t.tagName === 'SCRIPT' || t.tagName === 'LINK')) { b.className = 'fail'; b.querySelector('span').textContent = 'The game could not load'; } }, true);
+    </script>
+  </body>
+</html>

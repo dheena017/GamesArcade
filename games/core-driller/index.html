@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>Core Driller</title>
+    <meta name="description" content="Drill through four layers of earth, find eight relics and upgrade your rig." />
+    <meta name="theme-color" content="#0f1118" />
+    <!-- boot:start -->
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2314161d'/%3E%3Cpath d='M8 6h16v11H8z' fill='%234c8dff'/%3E%3Cpath d='M10 17h12l-6 11z' fill='%23c9ced9'/%3E%3C/svg%3E" />
+    <style>
+      #boot{position:fixed;inset:0;z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding:24px;box-sizing:border-box;background:#0f1118;color:#e6e8ee;font:600 17px/1.4 system-ui,'Segoe UI',sans-serif;text-align:center;transition:opacity .38s}
+      #boot.boot-bye{opacity:0;pointer-events:none}
+      #boot svg{width:min(300px,70vw);height:auto}
+      #boot strong{font-size:clamp(28px,5vw,42px);line-height:1.1;font-weight:800}
+      #boot .bar{width:min(300px,70vw);height:14px;border-radius:7px;background:#262b3a;overflow:hidden}
+      #boot .bar i{display:block;height:100%;width:100%;border-radius:7px;background:#4c8dff;transform-origin:0 50%;animation:boot-fill 7s cubic-bezier(.1,.7,.3,1) both}
+      #boot.boot-full .bar i{animation:none;transform:none}
+      @keyframes boot-fill{from{transform:scaleX(.03)}to{transform:scaleX(.92)}}
+      #boot .rig{animation:dig 1.1s ease-in-out infinite alternate}@keyframes dig{from{transform:translateY(-26px)}to{transform:translateY(20px)}}
+      @media (prefers-reduced-motion:reduce){#boot svg *{animation:none!important}}
+    </style>
+    <!-- boot:end -->
+    <script type="module" crossorigin src="./assets/index-WFmOKQz_.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BZ-RMSUH.css">
+  </head>
+  <body class="bg-[#09090b] text-zinc-100 overflow-hidden select-none">
+    <!-- boot:start -->
+    <div id="boot" role="status" aria-label="Core Driller is loading">
+      <svg viewBox="0 0 300 180" aria-hidden="true"><rect y="60" width="300" height="120" fill="#4a3426"/><rect y="104" width="300" height="76" fill="#3a2a2c"/><rect y="146" width="300" height="34" fill="#2b2333"/><path d="M126 60h48v88l-24 26-24-26z" fill="#12131a"/><g fill="#ffd34d"><path d="M60 92l9 9-9 9-9-9z"/><path d="M236 128l9 9-9 9-9-9z" fill="#6ee7ff"/><path d="M212 84l7 7-7 7-7-7z"/><path d="M84 150l8 8-8 8-8-8z" fill="#ff8b7d"/></g><g class="rig"><rect x="124" y="60" width="52" height="46" rx="9" fill="#4c8dff"/><rect x="134" y="68" width="32" height="18" rx="5" fill="#d8ecff"/><rect x="116" y="66" width="10" height="34" rx="4" fill="#2b5cb8"/><rect x="174" y="66" width="10" height="34" rx="4" fill="#2b5cb8"/><path d="M130 106h40l-20 36z" fill="#c9ced9"/><path d="M137 118h26M143 130h14" stroke="#7d8698" stroke-width="4"/></g></svg>
+      <strong>Core Driller</strong>
+      <div class="bar"><i></i></div>
+      <span>Checking the drill bit</span>
+    </div>
+    <!-- boot:end -->
+    <div id="root"></div>
+  </body>
+</html>

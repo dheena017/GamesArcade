@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Terrarium &amp; Bonsai Line</title>
+    <meta name="description" content="Grow 35 living terrariums along a winding greenhouse belt, from an empty jar to a wax-sealed miniature world." />
+    <meta name="theme-color" content="#4d7c5a" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23fbf6ea'/%3E%3Cpath d='M10 9c-3 2-3 4-3 6v9q0 3 3 3h12q3 0 3-3v-9c0-2 0-4-3-6z' fill='%23cfe3dc' stroke='%233e2f23' stroke-width='1.5'/%3E%3Crect x='10' y='4' width='12' height='5' rx='1.5' fill='%23c79a66' stroke='%233e2f23' stroke-width='1.5'/%3E%3Cpath d='M7.5 22q8-4 17 0v2q0 2.5-2.5 2.5H10q-2.5 0-2.5-2.5z' fill='%236f9a3c'/%3E%3Cpath d='M16 21v-6M16 17c-4 0-5-2-5-5 4 0 5 2 5 5zm0-1c0-3 2-4 5-4 0 3-2 5-5 5z' fill='%234d7c5a' stroke='%233e2f23' stroke-width='1'/%3E%3C/svg%3E" />
+    <style>
+      html,body{margin:0;background:#e9dfc2}
+      #boot{position:fixed;inset:0;z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding:24px;box-sizing:border-box;background:#fbf6ea;color:#3e2f23;font:600 17px/1.4 Georgia,serif;text-align:center;transition:opacity .38s}
+      #boot.boot-bye{opacity:0;pointer-events:none}
+      #boot svg{width:min(190px,40vh);height:auto}
+      #boot strong{font-size:clamp(26px,5vw,40px);line-height:1.1;color:#2f5a3f}
+      #boot .bar{width:min(300px,70vw);height:12px;border:1.5px solid #8f7448;border-radius:7px;background:#d8c8a4;overflow:hidden}
+      #boot .bar i{display:block;height:100%;background:#4d7c5a;transform-origin:0 50%;animation:boot-fill 7s cubic-bezier(.1,.7,.3,1) both}
+      #boot.boot-full .bar i{animation:none;transform:none}
+      @keyframes boot-fill{from{transform:scaleX(.03)}to{transform:scaleX(.92)}}
+      #boot .sprout{transform-origin:100px 150px;animation:grow 2.6s ease-out infinite alternate}
+      @keyframes grow{from{transform:scale(.55)}to{transform:none}}
+      @media (prefers-reduced-motion:reduce){#boot svg *{animation:none!important}}
+    </style>
+    <script type="module" crossorigin src="./assets/index-BdZXrpc8.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CNb_UfmB.css">
+  </head>
+  <body>
+    <div id="boot" role="status" aria-label="Terrarium &amp; Bonsai Line is loading">
+      <svg viewBox="0 0 200 210" aria-hidden="true"><path d="M62 42c-22 12-26 26-26 44v86q0 24 24 24h80q24 0 24-24V86c0-18-4-32-26-44z" fill="#dcebe4" stroke="#3e2f23" stroke-width="4"/><path d="M39 152q60-18 122 0v20q0 21-21 21H60q-21 0-21-21z" fill="#5f432e"/><path d="M39 152q14-14 30-6 14-14 32-3 18-10 32 3 16-6 28 6v7q-60-14-122 0z" fill="#6f9a3c" stroke="#3e2f23" stroke-width="2.5"/><g class="sprout" stroke="#3e2f23" stroke-width="3" stroke-linejoin="round"><path d="M100 148c-2-20 2-34 0-52" fill="none" stroke="#4d7c5a" stroke-width="6"/><path d="M100 118c-26 2-38-12-40-34 26-2 40 10 40 34z" fill="#7fa94c"/><path d="M100 104c0-24 12-36 38-38 0 24-12 38-38 38z" fill="#93b85a"/></g><rect x="60" y="16" width="80" height="30" rx="6" fill="#c79a66" stroke="#3e2f23" stroke-width="4"/><path d="M52 84q-6 40 0 60" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".8"/></svg>
+      <strong>Terrarium &amp; Bonsai Line</strong>
+      <div class="bar"><i></i></div>
+      <span>Warming the greenhouse</span>
+    </div>
+    <div id="root"></div>
+  </body>
+</html>

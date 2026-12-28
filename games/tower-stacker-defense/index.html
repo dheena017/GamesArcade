@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>Tower Stacker Defense</title>
+    <meta name="description" content="Stack your tower floor by floor and hold it against thirty waves from both sides." />
+    <meta name="theme-color" content="#2b2018" />
+    <!-- boot:start -->
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232a1f17'/%3E%3Cpath d='M9 14h14v14H9z' fill='%23a09a90'/%3E%3Cpath d='M7 14l9-10 9 10z' fill='%23d4553f'/%3E%3Cpath d='M14 21h4v7h-4z' fill='%232a1f17'/%3E%3C/svg%3E" />
+    <style>
+      #boot{position:fixed;inset:0;z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding:24px;box-sizing:border-box;background:#2b2018;color:#f2e6d3;font:600 17px/1.4 Georgia,serif;text-align:center;transition:opacity .38s}
+      #boot.boot-bye{opacity:0;pointer-events:none}
+      #boot svg{width:min(300px,70vw);height:auto}
+      #boot strong{font-size:clamp(28px,5vw,42px);line-height:1.1;font-weight:800}
+      #boot .bar{width:min(300px,70vw);height:14px;border-radius:7px;background:#4a3828;overflow:hidden}
+      #boot .bar i{display:block;height:100%;width:100%;border-radius:7px;background:#e9ad35;transform-origin:0 50%;animation:boot-fill 7s cubic-bezier(.1,.7,.3,1) both}
+      #boot.boot-full .bar i{animation:none;transform:none}
+      @keyframes boot-fill{from{transform:scaleX(.03)}to{transform:scaleX(.92)}}
+      #boot .f{animation:drop 2.8s cubic-bezier(.3,0,.5,1) infinite both}#boot .f2{animation-delay:.25s}#boot .f3{animation-delay:.5s}#boot .f4{animation-delay:.75s}@keyframes drop{0%{transform:translateY(-190px)}16%,100%{transform:none}}
+      @media (prefers-reduced-motion:reduce){#boot svg *{animation:none!important}}
+    </style>
+    <!-- boot:end -->
+    <script type="module" crossorigin src="./assets/index-CMyf1prX.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BPvUT3-9.css">
+  </head>
+  <body>
+    <!-- boot:start -->
+    <div id="boot" role="status" aria-label="Tower Stacker Defense is loading">
+      <svg viewBox="0 0 300 180" aria-hidden="true"><path d="M0 168q75-20 150-10t150-4v26H0z" fill="#4d5a33"/><g class="f f1"><rect x="112" y="128" width="76" height="36" fill="#8d8a86"/><path d="M142 164v-14a8 8 0 0 1 16 0v14z" fill="#3a2a1c"/></g><g class="f f2"><rect x="116" y="98" width="68" height="30" fill="#a09a90"/><path d="M147 106h6v14h-6z" fill="#3a2a1c"/></g><g class="f f3"><rect x="116" y="68" width="68" height="30" fill="#8d8a86"/><path d="M130 76h8v14h-8zM162 76h8v14h-8z" fill="#ffcf5c"/></g><g class="f f4"><path d="M106 68l44-46 44 46z" fill="#b2402f"/><path d="M150 24V4" stroke="#f2e6d3" stroke-width="4"/><path d="M152 4l22 7-22 7z" fill="#e9ad35"/></g></svg>
+      <strong>Tower Stacker Defense</strong>
+      <div class="bar"><i></i></div>
+      <span>Laying the first stones</span>
+    </div>
+    <!-- boot:end -->
+    <div id="root"></div>
+  </body>
+</html>

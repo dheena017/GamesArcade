@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Chocolate River Works</title>
+    <meta name="description" content="Run a storybook chocolate factory: cacao tumbles down chutes, the chocolate river turns the wheel, and truffles whoosh through glass tubes to the boutique." />
+    <meta name="theme-color" content="#3b2314" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23c89b3c'/%3E%3Crect x='3' y='3' width='26' height='26' rx='4' fill='%233b2314'/%3E%3Cpath d='M7 21c0-7 4-12 9-12s9 5 9 12z' fill='%238a4f28'/%3E%3Cpath d='M9 15c3-6 11-6 14 0-2 3-3 0-4 2s-3 1-4-1-3 2-6-1z' fill='%23f4e6cc'/%3E%3C/svg%3E" />
+    <style>html,body{margin:0;background:#2a180d}</style>
+    <!-- boot:start -->
+    <style>
+      #boot{position:fixed;inset:0;z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding:24px;box-sizing:border-box;background:#2f1b0f;color:#f7ead3;font:600 17px/1.4 Georgia,serif;text-align:center;transition:opacity .38s}
+      #boot.boot-bye{opacity:0;pointer-events:none}
+      #boot svg{width:min(300px,70vw);height:auto}
+      #boot strong{font-size:clamp(28px,5vw,42px);line-height:1.1;font-weight:800}
+      #boot .bar{width:min(300px,70vw);height:14px;border-radius:7px;background:#54341d;overflow:hidden}
+      #boot .bar i{display:block;height:100%;width:100%;border-radius:7px;background:#dda63a;transform-origin:0 50%;animation:boot-fill 7s cubic-bezier(.1,.7,.3,1) both}
+      #boot.boot-full .bar i{animation:none;transform:none}
+      @keyframes boot-fill{from{transform:scaleX(.03)}to{transform:scaleX(.92)}}
+      #boot .wheel{transform-origin:150px 96px;animation:turn 5s linear infinite}@keyframes turn{to{transform:rotate(360deg)}}#boot .river{animation:flow 2.4s linear infinite}#boot .two{animation-duration:1.7s}@keyframes flow{to{transform:translateX(60px)}}
+      @media (prefers-reduced-motion:reduce){#boot svg *{animation:none!important}}
+    </style>
+    <!-- boot:end -->
+    <script type="module" crossorigin src="./assets/index-BsIWZv6j.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-C2SOEBzU.css">
+  </head>
+  <body>
+    <!-- boot:start -->
+    <div id="boot" role="status" aria-label="Chocolate River Works is loading">
+      <svg viewBox="0 0 300 180" aria-hidden="true"><path d="M60 22h40l10 34h80v-20h26v90" fill="none" stroke="#b98a3a" stroke-width="12" stroke-linejoin="round"/><g class="wheel"><circle cx="150" cy="96" r="50" fill="none" stroke="#c9963f" stroke-width="10"/><path d="M150 40v112M94 96h112M110 56l80 80M190 56l-80 80" stroke="#8d6029" stroke-width="8"/><circle cx="150" cy="96" r="12" fill="#f3cf7f"/></g><path class="river" d="M-60 146q15-12 30 0t30 0 30 0 30 0 30 0 30 0 30 0 30 0 30 0 30 0 30 0 30 0 30 0v40H-60z" fill="#6e3d1e"/><path class="river two" d="M-60 158q15-10 30 0t30 0 30 0 30 0 30 0 30 0 30 0 30 0 30 0 30 0 30 0 30 0 30 0v30H-60z" fill="#8a5029"/></svg>
+      <strong>Chocolate River Works</strong>
+      <div class="bar"><i></i></div>
+      <span>Letting the river warm up</span>
+    </div>
+    <!-- boot:end -->
+    <div id="root"></div>
+  </body>
+</html>
