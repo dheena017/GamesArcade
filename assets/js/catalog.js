@@ -1,5 +1,6 @@
 import {
   CATALOG_PATH,
+  GAMES_DIR,
   MAX_VISIBLE_TAGS,
   PAGES_BASE_URL,
   SKELETON_CARD_COUNT,
@@ -21,7 +22,12 @@ export function escapeHtml(value) {
 
 /** Resolves the public standalone GitHub Pages URL for a game. */
 export function resolveGameUrl(game) {
-  return game.url || `${PAGES_BASE_URL}/play-${encodeURIComponent(game.slug)}/`;
+  return game.url || `${PAGES_BASE_URL}/${GAMES_DIR}/${encodeURIComponent(game.slug)}/`;
+}
+
+/** Resolves the bundled game build URL relative to the current page depth. */
+export function resolveGameFrameUrl(game, base = getSiteBase()) {
+  return `${base}${GAMES_DIR}/${encodeURIComponent(game.slug)}/`;
 }
 
 /** Resolves the dedicated detail/play page URL inside Soul Games Arcade. */
@@ -63,7 +69,7 @@ export function renderSkeletonCards(container, count = SKELETON_CARD_COUNT) {
 /** Builds standardized card HTML linking directly to the game's dedicated page. */
 export function buildGameCardMarkup(game, base = getSiteBase()) {
   const detailUrl = resolveDetailPageUrl(game.slug, base);
-  const liveUrl = resolveGameUrl(game);
+  const liveUrl = resolveGameFrameUrl(game, base);
   const isFav = arcadeStorage.isFavorite(game.slug);
   const tagsMarkup = game.tags
     .slice(0, MAX_VISIBLE_TAGS)

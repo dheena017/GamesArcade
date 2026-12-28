@@ -22,7 +22,7 @@ function buildPage(game) {
   const desc = escapeHtml(game.description);
   const genre = escapeHtml(game.genre);
   const slug = escapeHtml(game.slug);
-  const url = escapeHtml(game.url);
+  const gameUrl = `../../games/${slug}/`;
   const cover = escapeHtml(game.cover);
   const accent = escapeHtml(game.accent || '#38bdf8');
   const accentText = escapeHtml(game.accentText || '#0b0f19');
@@ -93,14 +93,14 @@ function buildPage(game) {
             <button type="button" class="tool-btn" id="detail-share-btn">⤴ Share</button>
             <button type="button" class="tool-btn" id="detail-reload-btn">↻ Reload</button>
             <button type="button" class="tool-btn" id="detail-fullscreen-btn">⛶ Fullscreen</button>
-            <a class="tool-btn" href="${url}" target="_blank" rel="noopener noreferrer">↗ Full Tab</a>
+            <a class="tool-btn" href="${gameUrl}" target="_blank" rel="noopener noreferrer">↗ Full Tab</a>
           </div>
         </div>
         <div class="detail-frame-wrap">
           <div class="player-loader" id="detail-loader" role="status" aria-live="polite" style="--loader-accent: ${accent}">
             <div class="loader-spinner" aria-hidden="true"></div>
             <p class="loader-title">Loading ${title}…</p>
-            <p class="loader-status" id="detail-loader-status">Connecting to game server…</p>
+            <p class="loader-status" id="detail-loader-status">Loading game files…</p>
           </div>
           <iframe
             id="detail-iframe"
@@ -128,7 +128,7 @@ function buildPage(game) {
             <div><dt>Price</dt><dd>100% Free</dd></div>
             <div><dt>Platform</dt><dd>Browser (Desktop &amp; Mobile)</dd></div>
             <div><dt>Saves</dt><dd>Local Browser Storage</dd></div>
-            <div><dt>Standalone URL</dt><dd><a class="footer-link" href="${url}" target="_blank" rel="noopener noreferrer">Open ↗</a></dd></div>
+            <div><dt>Standalone URL</dt><dd><a class="footer-link" href="${gameUrl}" target="_blank" rel="noopener noreferrer">Open ↗</a></dd></div>
           </dl>
         </aside>
       </section>

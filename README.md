@@ -6,28 +6,28 @@ Play all **16 original browser games** for free directly on GitHub Pages — zer
 - **Browse by Genre:** https://dheena017.github.io/games-arcade/genres.html
 - **Saved & Recently Played:** https://dheena017.github.io/games-arcade/favorites.html
 
-> All 16 source code repositories remain **PRIVATE**. Each game is published as its own separate public GitHub Pages site (`play-<slug>`) containing only the compiled static build, and has a dedicated page inside this arcade under `play/<slug>/`.
+> All 16 source code repositories remain **PRIVATE**. Compiled static builds for every game are hosted directly inside this single repository under `games/<slug>/` (no separate `play-*` repos needed), and each game has a dedicated page under `play/<slug>/`.
 
 ## Playable Games
 
 | Game | Genre | Arcade Page | Standalone URL |
 | :--- | :--- | :--- | :--- |
-| Artisan Donut Line | Tycoon | [Play Page](https://dheena017.github.io/games-arcade/play/artisan-donut-line/) | https://dheena017.github.io/play-artisan-donut-line/ |
-| Boba Belt Tycoon | Tycoon | [Play Page](https://dheena017.github.io/games-arcade/play/boba-belt-tycoon/) | https://dheena017.github.io/play-boba-belt-tycoon/ |
-| Cat Café Treat Works | Tycoon | [Play Page](https://dheena017.github.io/games-arcade/play/cat-cafe-treat-works/) | https://dheena017.github.io/play-cat-cafe-treat-works/ |
-| Chocolate River Works | Tycoon | [Play Page](https://dheena017.github.io/games-arcade/play/chocolate-river-works/) | https://dheena017.github.io/play-chocolate-river-works/ |
-| Core Driller | Action | [Play Page](https://dheena017.github.io/games-arcade/play/core-driller/) | https://dheena017.github.io/play-core-driller/ |
-| Foreclosed Arcade Hunter | Simulation | [Play Page](https://dheena017.github.io/games-arcade/play/foreclosed-arcade-hunter/) | https://dheena017.github.io/play-foreclosed-arcade-hunter/ |
-| Gemstone & Jewelry Mill | Tycoon | [Play Page](https://dheena017.github.io/games-arcade/play/gemstone-jewelry-mill/) | https://dheena017.github.io/play-gemstone-jewelry-mill/ |
-| Goblin Vault Inc. | Tower Defense | [Play Page](https://dheena017.github.io/games-arcade/play/goblin-vault/) | https://dheena017.github.io/play-goblin-vault/ |
-| Green Valley | Farming Sim | [Play Page](https://dheena017.github.io/games-arcade/play/green-valley/) | https://dheena017.github.io/play-green-valley/ |
-| Lacquer Kingdoms | Strategy | [Play Page](https://dheena017.github.io/games-arcade/play/lacquer-kingdoms/) | https://dheena017.github.io/play-lacquer-kingdoms/ |
-| Lost Luggage Auction | Simulation | [Play Page](https://dheena017.github.io/games-arcade/play/lost-luggage-auction/) | https://dheena017.github.io/play-lost-luggage-auction/ |
-| Neon Pulse | Action | [Play Page](https://dheena017.github.io/games-arcade/play/neon-pulse/) | https://dheena017.github.io/play-neon-pulse/ |
-| Rice Empire Tycoon | Tycoon | [Play Page](https://dheena017.github.io/games-arcade/play/rice-empire-tycoon/) | https://dheena017.github.io/play-rice-empire-tycoon/ |
-| Terrarium & Bonsai Line | Tycoon | [Play Page](https://dheena017.github.io/games-arcade/play/terrarium-bonsai-line/) | https://dheena017.github.io/play-terrarium-bonsai-line/ |
-| Tower Stacker Defense | Tower Defense | [Play Page](https://dheena017.github.io/games-arcade/play/tower-stacker-defense/) | https://dheena017.github.io/play-tower-stacker-defense/ |
-| Vinyl Record Press | Music | [Play Page](https://dheena017.github.io/games-arcade/play/vinyl-record-press/) | https://dheena017.github.io/play-vinyl-record-press/ |
+| Artisan Donut Line | Tycoon | [Play Page](https://dheena017.github.io/games-arcade/play/artisan-donut-line/) | https://dheena017.github.io/games-arcade/games/artisan-donut-line/ |
+| Boba Belt Tycoon | Tycoon | [Play Page](https://dheena017.github.io/games-arcade/play/boba-belt-tycoon/) | https://dheena017.github.io/games-arcade/games/boba-belt-tycoon/ |
+| Cat Café Treat Works | Tycoon | [Play Page](https://dheena017.github.io/games-arcade/play/cat-cafe-treat-works/) | https://dheena017.github.io/games-arcade/games/cat-cafe-treat-works/ |
+| Chocolate River Works | Tycoon | [Play Page](https://dheena017.github.io/games-arcade/play/chocolate-river-works/) | https://dheena017.github.io/games-arcade/games/chocolate-river-works/ |
+| Core Driller | Action | [Play Page](https://dheena017.github.io/games-arcade/play/core-driller/) | https://dheena017.github.io/games-arcade/games/core-driller/ |
+| Foreclosed Arcade Hunter | Simulation | [Play Page](https://dheena017.github.io/games-arcade/play/foreclosed-arcade-hunter/) | https://dheena017.github.io/games-arcade/games/foreclosed-arcade-hunter/ |
+| Gemstone & Jewelry Mill | Tycoon | [Play Page](https://dheena017.github.io/games-arcade/play/gemstone-jewelry-mill/) | https://dheena017.github.io/games-arcade/games/gemstone-jewelry-mill/ |
+| Goblin Vault Inc. | Tower Defense | [Play Page](https://dheena017.github.io/games-arcade/play/goblin-vault/) | https://dheena017.github.io/games-arcade/games/goblin-vault/ |
+| Green Valley | Farming Sim | [Play Page](https://dheena017.github.io/games-arcade/play/green-valley/) | https://dheena017.github.io/games-arcade/games/green-valley/ |
+| Lacquer Kingdoms | Strategy | [Play Page](https://dheena017.github.io/games-arcade/play/lacquer-kingdoms/) | https://dheena017.github.io/games-arcade/games/lacquer-kingdoms/ |
+| Lost Luggage Auction | Simulation | [Play Page](https://dheena017.github.io/games-arcade/play/lost-luggage-auction/) | https://dheena017.github.io/games-arcade/games/lost-luggage-auction/ |
+| Neon Pulse | Action | [Play Page](https://dheena017.github.io/games-arcade/play/neon-pulse/) | https://dheena017.github.io/games-arcade/games/neon-pulse/ |
+| Rice Empire Tycoon | Tycoon | [Play Page](https://dheena017.github.io/games-arcade/play/rice-empire-tycoon/) | https://dheena017.github.io/games-arcade/games/rice-empire-tycoon/ |
+| Terrarium & Bonsai Line | Tycoon | [Play Page](https://dheena017.github.io/games-arcade/play/terrarium-bonsai-line/) | https://dheena017.github.io/games-arcade/games/terrarium-bonsai-line/ |
+| Tower Stacker Defense | Tower Defense | [Play Page](https://dheena017.github.io/games-arcade/play/tower-stacker-defense/) | https://dheena017.github.io/games-arcade/games/tower-stacker-defense/ |
+| Vinyl Record Press | Music | [Play Page](https://dheena017.github.io/games-arcade/play/vinyl-record-press/) | https://dheena017.github.io/games-arcade/games/vinyl-record-press/ |
 
 ## Run Locally
 
@@ -47,7 +47,7 @@ cd C:\Users\dheen\Soul-DevPortal\games\games-arcade
 python -m http.server 5208
 ```
 
-Then open **`http://localhost:5208`** in your browser. *(Unique assigned port: **`5208`**; embedded iframes load the live `play-<slug>` GitHub Pages URLs automatically.)*
+Then open **`http://localhost:5208`** in your browser. *(Unique assigned port: **`5208`**; embedded iframes load the bundled builds under `games/<slug>/` automatically.)*
 
 ### Unique Local Port Map
 
@@ -97,6 +97,7 @@ games-arcade/
   genres.html           # Browse by Genre
   favorites.html        # Saved & Recently Played (localStorage)
   play/<slug>/          # 16 dedicated game pages
+  games/<slug>/         # 16 compiled static game builds (tracked for GitHub Pages)
   data/games.json       # Single source of truth for game catalog
   assets/
     covers/             # Cover artwork for all 16 games

@@ -8,7 +8,7 @@ import {
   fetchCatalog,
   getSiteBase,
   resolveDetailPageUrl,
-  resolveGameUrl,
+  resolveGameFrameUrl,
   showToast,
   updateNavFavoriteCount,
   wireCardInteractions,
@@ -63,7 +63,7 @@ export class GameDetailPage {
   #loadGameFrame() {
     if (!this.#game) return;
     this.#clearSlowTimer();
-    const url = resolveGameUrl(this.#game);
+    const url = resolveGameFrameUrl(this.#game, this.#base);
     this.#elements.iframe.classList.remove('is-loaded');
     this.#elements.loader.classList.remove('hidden', 'is-fade-out');
     this.#elements.loaderStatus.textContent = LOADING_MESSAGES.GAME_CONNECTING;
