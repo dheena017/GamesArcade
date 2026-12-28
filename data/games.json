@@ -7,7 +7,8 @@
     "tags": ["tycoon", "idle-game", "canvas", "react", "typescript"],
     "cover": "assets/covers/artisan-donut-line.png",
     "url": "https://dheena017.github.io/play-artisan-donut-line/",
-    "accent": "#f59e0b"
+    "accent": "#fbbf24",
+    "accentText": "#0b0f19"
   },
   {
     "slug": "boba-belt-tycoon",
@@ -17,17 +18,19 @@
     "tags": ["tycoon", "idle-game", "canvas", "react", "typescript"],
     "cover": "assets/covers/boba-belt-tycoon.png",
     "url": "https://dheena017.github.io/play-boba-belt-tycoon/",
-    "accent": "#ec4899"
+    "accent": "#f472b6",
+    "accentText": "#0b0f19"
   },
   {
     "slug": "cat-cafe-treat-works",
-    "title": "Cat CafÃ© Treat Works",
-    "description": "Run a cozy isometric cat cafÃ©: three kitchen belts, eight machines, twenty gourmet treats and twelve cats to befriend.",
+    "title": "Cat Café Treat Works",
+    "description": "Run a cozy isometric cat café: three kitchen belts, eight machines, twenty gourmet treats and twelve cats to befriend.",
     "genre": "Tycoon",
     "tags": ["tycoon", "idle-game", "canvas", "react", "typescript"],
     "cover": "assets/covers/cat-cafe-treat-works.png",
     "url": "https://dheena017.github.io/play-cat-cafe-treat-works/",
-    "accent": "#fb923c"
+    "accent": "#fb923c",
+    "accentText": "#0b0f19"
   },
   {
     "slug": "chocolate-river-works",
@@ -37,7 +40,8 @@
     "tags": ["tycoon", "idle-game", "canvas", "react", "typescript"],
     "cover": "assets/covers/chocolate-river-works.png",
     "url": "https://dheena017.github.io/play-chocolate-river-works/",
-    "accent": "#d97706"
+    "accent": "#d97706",
+    "accentText": "#ffffff"
   },
   {
     "slug": "core-driller",
@@ -47,7 +51,8 @@
     "tags": ["action", "mining", "canvas", "react", "typescript"],
     "cover": "assets/covers/core-driller.png",
     "url": "https://dheena017.github.io/play-core-driller/",
-    "accent": "#f97316"
+    "accent": "#f97316",
+    "accentText": "#0b0f19"
   },
   {
     "slug": "foreclosed-arcade-hunter",
@@ -57,7 +62,8 @@
     "tags": ["auction", "simulation", "canvas", "react", "typescript"],
     "cover": "assets/covers/foreclosed-arcade-hunter.png",
     "url": "https://dheena017.github.io/play-foreclosed-arcade-hunter/",
-    "accent": "#a855f7"
+    "accent": "#a78bfa",
+    "accentText": "#0b0f19"
   },
   {
     "slug": "gemstone-jewelry-mill",
@@ -67,17 +73,19 @@
     "tags": ["tycoon", "idle-game", "canvas", "react", "typescript"],
     "cover": "assets/covers/gemstone-jewelry-mill.jpg",
     "url": "https://dheena017.github.io/play-gemstone-jewelry-mill/",
-    "accent": "#06b6d4"
+    "accent": "#22d3ee",
+    "accentText": "#0b0f19"
   },
   {
     "slug": "goblin-vault",
     "title": "Goblin Vault Inc.",
-    "description": "Manage a torchlit underground dungeonâ€”install synergistic traps, hire goblin crews, defeat invading heroes and bosses, collect relics, and prestige for Vault Gems.",
+    "description": "Manage a torchlit underground dungeon—install synergistic traps, hire goblin crews, defeat invading heroes and bosses, collect relics, and prestige for Vault Gems.",
     "genre": "Tower Defense",
     "tags": ["tower-defense", "idle-game", "canvas", "react", "typescript"],
     "cover": "assets/covers/goblin-vault.jpg",
     "url": "https://dheena017.github.io/play-goblin-vault/",
-    "accent": "#eab308"
+    "accent": "#eab308",
+    "accentText": "#0b0f19"
   },
   {
     "slug": "green-valley",
@@ -87,7 +95,8 @@
     "tags": ["farming-sim", "sandbox", "canvas", "react", "typescript"],
     "cover": "assets/covers/green-valley.png",
     "url": "https://dheena017.github.io/play-green-valley/",
-    "accent": "#22c55e"
+    "accent": "#4ade80",
+    "accentText": "#0b0f19"
   },
   {
     "slug": "lacquer-kingdoms",
@@ -97,7 +106,8 @@
     "tags": ["strategy", "canvas", "typescript", "vite"],
     "cover": "assets/covers/lacquer-kingdoms.svg",
     "url": "https://dheena017.github.io/play-lacquer-kingdoms/",
-    "accent": "#ef4444"
+    "accent": "#e11d48",
+    "accentText": "#ffffff"
   },
   {
     "slug": "lost-luggage-auction",
@@ -107,7 +117,8 @@
     "tags": ["auction", "simulation", "react", "typescript"],
     "cover": "assets/covers/lost-luggage-auction.jpg",
     "url": "https://dheena017.github.io/play-lost-luggage-auction/",
-    "accent": "#38bdf8"
+    "accent": "#38bdf8",
+    "accentText": "#0b0f19"
   },
   {
     "slug": "neon-pulse",
@@ -117,7 +128,8 @@
     "tags": ["arcade", "action", "web-audio", "canvas", "react"],
     "cover": "assets/covers/neon-pulse.jpg",
     "url": "https://dheena017.github.io/play-neon-pulse/",
-    "accent": "#22d3ee"
+    "accent": "#67e8f9",
+    "accentText": "#0b0f19"
   },
   {
     "slug": "rice-empire-tycoon",
@@ -127,7 +139,8 @@
     "tags": ["tycoon", "idle-game", "canvas", "react", "typescript"],
     "cover": "assets/covers/rice-empire-tycoon.png",
     "url": "https://dheena017.github.io/play-rice-empire-tycoon/",
-    "accent": "#84cc16"
+    "accent": "#a3e635",
+    "accentText": "#0b0f19"
   },
   {
     "slug": "terrarium-bonsai-line",
@@ -137,7 +150,8 @@
     "tags": ["tycoon", "idle-game", "canvas", "react", "typescript"],
     "cover": "assets/covers/terrarium-bonsai-line.png",
     "url": "https://dheena017.github.io/play-terrarium-bonsai-line/",
-    "accent": "#10b981"
+    "accent": "#34d399",
+    "accentText": "#0b0f19"
   },
   {
     "slug": "tower-stacker-defense",
@@ -147,7 +161,8 @@
     "tags": ["tower-defense", "strategy", "canvas", "react", "typescript"],
     "cover": "assets/covers/tower-stacker-defense.jpg",
     "url": "https://dheena017.github.io/play-tower-stacker-defense/",
-    "accent": "#f43f5e"
+    "accent": "#fb7185",
+    "accentText": "#0b0f19"
   },
   {
     "slug": "vinyl-record-press",
@@ -157,6 +172,7 @@
     "tags": ["tycoon", "music", "web-audio", "canvas", "react"],
     "cover": "assets/covers/vinyl-record-press.png",
     "url": "https://dheena017.github.io/play-vinyl-record-press/",
-    "accent": "#8b5cf6"
+    "accent": "#818cf8",
+    "accentText": "#ffffff"
   }
 ]

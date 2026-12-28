@@ -184,7 +184,7 @@ export class ArcadePortal {
       .join('');
 
     return `
-      <article class="game-card" style="--card-accent: ${escapeHtml(game.accent)}">
+      <article class="game-card" style="--card-accent: ${escapeHtml(game.accent)}; --card-accent-text: ${escapeHtml(game.accentText || '#0b0f19')}">
         <div class="card-media" tabindex="0" role="button" aria-label="Play ${escapeHtml(game.title)}" data-slug="${escapeHtml(game.slug)}">
           <img src="./${escapeHtml(game.cover)}" alt="${escapeHtml(game.title)} cover art" loading="lazy" />
           <span class="card-genre-badge">${escapeHtml(game.genre)}</span>
