@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Saved &amp; Recently Played — Soul Games Arcade</title>
+    <meta
+      name="description"
+      content="Your saved favorite games and recently played history on Soul Games Arcade."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Outfit:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./assets/css/styles.css" />
+  </head>
+  <body data-base="./">
+    <div class="ambient-glow ambient-glow-left" aria-hidden="true"></div>
+    <div class="ambient-glow ambient-glow-right" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="./" aria-label="Soul Games Arcade Home">
+          <span class="brand-mark" aria-hidden="true">◆</span>
+          <span class="brand-text">Soul Games <span class="brand-accent">Arcade</span></span>
+        </a>
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a class="nav-link" href="./">Arcade</a>
+          <a class="nav-link" href="./genres.html">Genres</a>
+          <a class="nav-link is-active" href="./favorites.html" aria-current="page">Saved <span class="nav-badge hidden" id="nav-fav-count">0</span></a>
+        </nav>
+        <div class="header-actions">
+          <button type="button" class="btn btn-secondary" id="random-game-btn">
+            <span aria-hidden="true">🎲</span> Surprise Me
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="page-hero">
+        <p class="eyebrow">Your Library</p>
+        <h1 class="page-title">Saved &amp; <span class="gradient-text">Recently Played</span></h1>
+        <p class="page-subtitle">Stored privately in your browser — no account required.</p>
+      </section>
+
+      <section class="shelf-section">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">Favorites</h2>
+            <p class="section-subtitle">Click the heart on any game card to keep it here.</p>
+          </div>
+        </div>
+        <div class="games-grid" id="favorites-grid" aria-busy="true"></div>
+        <div class="empty-state hidden" id="favorites-empty">
+          <p class="empty-title">No saved favorites yet</p>
+          <p class="empty-copy">Tap the ♡ button on any game to build your personal arcade shelf.</p>
+          <a class="btn btn-primary" href="./">Browse All Games</a>
+        </div>
+      </section>
+
+      <section class="shelf-section">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">Recently Played</h2>
+            <p class="section-subtitle">Jump right back into games you opened recently.</p>
+          </div>
+          <button type="button" class="btn btn-secondary hidden" id="clear-recent-btn">Clear History</button>
+        </div>
+        <div class="games-grid" id="recent-grid"></div>
+        <div class="empty-state hidden" id="recent-empty">
+          <p class="empty-title">No play history yet</p>
+          <p class="empty-copy">Open any game page and it will automatically appear here.</p>
+          <a class="btn btn-primary" href="./genres.html">Explore Genres</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>Built by <strong>dheena017</strong> · Hosted free on GitHub Pages</p>
+        <p class="footer-note"><a class="footer-link" href="./">← Back to All Games</a></p>
+      </div>
+    </footer>
+
+    <script type="module" src="./assets/js/FavoritesPage.js"></script>
+  </body>
+</html>

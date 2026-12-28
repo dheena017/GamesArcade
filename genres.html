@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Browse by Genre — Soul Games Arcade</title>
+    <meta
+      name="description"
+      content="Explore all 16 free browser games organized by genre: Tycoon, Tower Defense, Action, Simulation, Farming Sim, Strategy, and Music."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Outfit:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./assets/css/styles.css" />
+  </head>
+  <body data-base="./">
+    <div class="ambient-glow ambient-glow-left" aria-hidden="true"></div>
+    <div class="ambient-glow ambient-glow-right" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="./" aria-label="Soul Games Arcade Home">
+          <span class="brand-mark" aria-hidden="true">◆</span>
+          <span class="brand-text">Soul Games <span class="brand-accent">Arcade</span></span>
+        </a>
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a class="nav-link" href="./">Arcade</a>
+          <a class="nav-link is-active" href="./genres.html" aria-current="page">Genres</a>
+          <a class="nav-link" href="./favorites.html">Saved <span class="nav-badge hidden" id="nav-fav-count">0</span></a>
+        </nav>
+        <div class="header-actions">
+          <button type="button" class="btn btn-secondary" id="random-game-btn">
+            <span aria-hidden="true">🎲</span> Surprise Me
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="page-hero">
+        <p class="eyebrow">Curated Collections</p>
+        <h1 class="page-title">Browse by <span class="gradient-text">Genre</span></h1>
+        <p class="page-subtitle" id="genres-summary">Loading genres…</p>
+      </section>
+
+      <div id="genres-container" class="games-grid" aria-busy="true"></div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>Built by <strong>dheena017</strong> · Hosted free on GitHub Pages</p>
+        <p class="footer-note"><a class="footer-link" href="./">← Back to All Games</a></p>
+      </div>
+    </footer>
+
+    <script type="module" src="./assets/js/GenresPage.js"></script>
+  </body>
+</html>

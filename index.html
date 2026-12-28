@@ -3,10 +3,10 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Soul Games Arcade — Play 16 Free Browser Games</title>
+    <title>Soul Games Arcade — 16 Free Browser Games</title>
     <meta
       name="description"
-      content="Play 16 original browser games for free directly on GitHub Pages — tycoon factories, tower defense, cozy farming sims, auctions, arcade action, and strategy."
+      content="Play 16 original browser games for free on dedicated pages — tycoon factories, tower defense, cozy farming sims, auctions, arcade action, and strategy."
     />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -16,7 +16,7 @@
     />
     <link rel="stylesheet" href="./assets/css/styles.css" />
   </head>
-  <body>
+  <body data-base="./">
     <div class="ambient-glow ambient-glow-left" aria-hidden="true"></div>
     <div class="ambient-glow ambient-glow-right" aria-hidden="true"></div>
 
@@ -26,8 +26,12 @@
           <span class="brand-mark" aria-hidden="true">◆</span>
           <span class="brand-text">Soul Games <span class="brand-accent">Arcade</span></span>
         </a>
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a class="nav-link is-active" href="./" aria-current="page">Arcade</a>
+          <a class="nav-link" href="./genres.html">Genres</a>
+          <a class="nav-link" href="./favorites.html">Saved <span class="nav-badge hidden" id="nav-fav-count">0</span></a>
+        </nav>
         <div class="header-actions">
-          <span class="pill-stat" id="game-count-badge">16 Free Games</span>
           <button type="button" class="btn btn-secondary" id="random-game-btn">
             <span aria-hidden="true">🎲</span> Surprise Me
           </button>
@@ -37,18 +41,46 @@
 
     <main class="container">
       <section class="hero">
-        <p class="eyebrow">100% Free · Instant Play · No Login</p>
+        <p class="eyebrow">100% Free · Separate Play Pages · No Login</p>
         <h1 class="hero-title">
           Original Browser Games,<br />
-          <span class="gradient-text">Ready to Play Right Here.</span>
+          <span class="gradient-text">Built to Play Instantly.</span>
         </h1>
         <p class="hero-subtitle">
-          A curated collection of handcrafted tycoon factories, tower defense,
-          farming sims, auctions, real-time strategy, and arcade action games
-          hosted free on GitHub Pages.
+          Every game has its own dedicated page with full-screen play, related recommendations,
+          and local save support — hosted free on GitHub Pages.
         </p>
 
-        <div class="controls-bar">
+        <div class="stats-strip">
+          <div class="stat-card"><strong id="stat-games">16</strong><span>Playable Games</span></div>
+          <div class="stat-card"><strong id="stat-genres">7</strong><span>Genres</span></div>
+          <div class="stat-card"><strong>100%</strong><span>Free · No Ads</span></div>
+          <div class="stat-card"><strong>Instant</strong><span>Browser Play</span></div>
+        </div>
+      </section>
+
+      <section class="spotlight hidden" id="spotlight-banner" aria-label="Featured game"></section>
+
+      <section class="shelf-section hidden" id="recent-section" aria-label="Recently played">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">Continue Playing</h2>
+            <p class="section-subtitle">Pick up right where you left off.</p>
+          </div>
+          <a class="btn btn-secondary" href="./favorites.html">View All ›</a>
+        </div>
+        <div class="games-grid" id="recent-grid"></div>
+      </section>
+
+      <section class="catalog-section" aria-label="Full game catalog">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">All Games</h2>
+            <p class="section-subtitle">Search, filter by genre, or open any game's dedicated page.</p>
+          </div>
+        </div>
+
+        <div class="controls-bar controls-bar-wide">
           <label class="search-box" aria-label="Search games">
             <span class="search-icon" aria-hidden="true">⌕</span>
             <input
@@ -69,18 +101,17 @@
           </div>
         </div>
 
-        <div class="tag-filters" id="tag-filters" role="tablist" aria-label="Filter games by genre or tag"></div>
-      </section>
+        <div class="tag-filters tag-filters-left" id="tag-filters" role="tablist" aria-label="Filter games by genre"></div>
 
-      <section aria-label="Game catalog">
         <div class="results-meta">
           <span id="results-count">Loading game catalog…</span>
           <button type="button" class="clear-btn hidden" id="clear-filters-btn">Clear filters</button>
         </div>
+
         <div class="games-grid" id="games-grid" aria-busy="true"></div>
         <div class="empty-state hidden" id="empty-state">
           <p class="empty-title" id="empty-title">No matching games found</p>
-          <p class="empty-copy" id="empty-copy">Try a different search word or reset the active tag filter.</p>
+          <p class="empty-copy" id="empty-copy">Try a different search word or reset the active genre filter.</p>
           <button type="button" class="btn btn-primary" id="empty-reset-btn">Show all games</button>
         </div>
       </section>
@@ -89,44 +120,9 @@
     <footer class="site-footer">
       <div class="container footer-inner">
         <p>Built by <strong>dheena017</strong> · Hosted free on GitHub Pages</p>
-        <p class="footer-note">Progress saves locally in your browser via <code>localStorage</code>.</p>
+        <p class="footer-note">Favorites &amp; game saves stay locally in your browser via <code>localStorage</code>.</p>
       </div>
     </footer>
-
-    <!-- Live Game Player Modal -->
-    <div class="player-modal hidden" id="player-modal" role="dialog" aria-modal="true" aria-labelledby="player-title">
-      <div class="player-backdrop" id="player-backdrop"></div>
-      <div class="player-shell" id="player-shell">
-        <div class="player-toolbar">
-          <div class="player-info">
-            <span class="player-dot" id="player-dot" aria-hidden="true"></span>
-            <h2 class="player-title" id="player-title">Game Title</h2>
-            <span class="player-genre" id="player-genre">Genre</span>
-          </div>
-          <div class="player-actions">
-            <button type="button" class="tool-btn" id="player-prev-btn" title="Previous game">‹ Prev</button>
-            <button type="button" class="tool-btn" id="player-next-btn" title="Next game">Next ›</button>
-            <button type="button" class="tool-btn" id="player-reload-btn" title="Reload game">↻ Reload</button>
-            <button type="button" class="tool-btn" id="player-fullscreen-btn" title="Toggle fullscreen">⛶ Fullscreen</button>
-            <a class="tool-btn" id="player-open-tab" href="./" target="_blank" rel="noopener noreferrer" title="Open in new tab">↗ New Tab</a>
-            <button type="button" class="tool-btn tool-btn-close" id="player-close-btn" aria-label="Close game">✕ Close</button>
-          </div>
-        </div>
-        <div class="player-frame-wrap">
-          <div class="player-loader hidden" id="player-loader" role="status" aria-live="polite">
-            <div class="loader-spinner" id="player-spinner" aria-hidden="true"></div>
-            <p class="loader-title" id="player-loader-title">Loading game…</p>
-            <p class="loader-status" id="player-loader-status">Connecting to game server…</p>
-          </div>
-          <iframe
-            id="player-iframe"
-            title="Playable game frame"
-            allow="autoplay; fullscreen; gamepad; clipboard-write"
-            loading="lazy"
-          ></iframe>
-        </div>
-      </div>
-    </div>
 
     <script type="module" src="./assets/js/main.js"></script>
   </body>
