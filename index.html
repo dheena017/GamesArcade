@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Soul Games Arcade — Play 16 Free Browser Games</title>
+    <meta
+      name="description"
+      content="Play 16 original browser games for free directly on GitHub Pages — tycoon factories, tower defense, cozy farming sims, auctions, arcade action, and strategy."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Outfit:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="ambient-glow ambient-glow-left" aria-hidden="true"></div>
+    <div class="ambient-glow ambient-glow-right" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="./" aria-label="Soul Games Arcade Home">
+          <span class="brand-mark" aria-hidden="true">◆</span>
+          <span class="brand-text">Soul Games <span class="brand-accent">Arcade</span></span>
+        </a>
+        <div class="header-actions">
+          <span class="pill-stat" id="game-count-badge">16 Free Games</span>
+          <button type="button" class="btn btn-secondary" id="random-game-btn">
+            <span aria-hidden="true">🎲</span> Surprise Me
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="hero">
+        <p class="eyebrow">100% Free · Instant Play · No Login</p>
+        <h1 class="hero-title">
+          Original Browser Games,<br />
+          <span class="gradient-text">Ready to Play Right Here.</span>
+        </h1>
+        <p class="hero-subtitle">
+          A curated collection of handcrafted tycoon factories, tower defense,
+          farming sims, auctions, real-time strategy, and arcade action games
+          hosted free on GitHub Pages.
+        </p>
+
+        <div class="controls-bar">
+          <label class="search-box" aria-label="Search games">
+            <span class="search-icon" aria-hidden="true">⌕</span>
+            <input
+              type="search"
+              id="search-input"
+              placeholder="Search games, genres, or tags..."
+              autocomplete="off"
+            />
+          </label>
+          <div class="sort-wrap">
+            <label for="sort-select" class="sr-only">Sort games</label>
+            <select id="sort-select" class="sort-select">
+              <option value="featured">Sort: Featured</option>
+              <option value="title-asc">Sort: A → Z</option>
+              <option value="title-desc">Sort: Z → A</option>
+              <option value="genre">Sort: Genre</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="tag-filters" id="tag-filters" role="tablist" aria-label="Filter games by genre or tag"></div>
+      </section>
+
+      <section aria-label="Game catalog">
+        <div class="results-meta">
+          <span id="results-count">Showing 16 of 16 games</span>
+          <button type="button" class="clear-btn hidden" id="clear-filters-btn">Clear filters</button>
+        </div>
+        <div class="games-grid" id="games-grid"></div>
+        <div class="empty-state hidden" id="empty-state">
+          <p class="empty-title">No matching games found</p>
+          <p class="empty-copy">Try a different search word or reset the active tag filter.</p>
+          <button type="button" class="btn btn-primary" id="empty-reset-btn">Show all games</button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>Built by <strong>dheena017</strong> · Hosted free on GitHub Pages</p>
+        <p class="footer-note">Progress saves locally in your browser via <code>localStorage</code>.</p>
+      </div>
+    </footer>
+
+    <!-- Live Game Player Modal -->
+    <div class="player-modal hidden" id="player-modal" role="dialog" aria-modal="true" aria-labelledby="player-title">
+      <div class="player-backdrop" id="player-backdrop"></div>
+      <div class="player-shell" id="player-shell">
+        <div class="player-toolbar">
+          <div class="player-info">
+            <span class="player-dot" id="player-dot" aria-hidden="true"></span>
+            <h2 class="player-title" id="player-title">Game Title</h2>
+            <span class="player-genre" id="player-genre">Genre</span>
+          </div>
+          <div class="player-actions">
+            <button type="button" class="tool-btn" id="player-prev-btn" title="Previous game">‹ Prev</button>
+            <button type="button" class="tool-btn" id="player-next-btn" title="Next game">Next ›</button>
+            <button type="button" class="tool-btn" id="player-reload-btn" title="Reload game">↻ Reload</button>
+            <button type="button" class="tool-btn" id="player-fullscreen-btn" title="Toggle fullscreen">⛶ Fullscreen</button>
+            <a class="tool-btn" id="player-open-tab" href="./" target="_blank" rel="noopener noreferrer" title="Open in new tab">↗ New Tab</a>
+            <button type="button" class="tool-btn tool-btn-close" id="player-close-btn" aria-label="Close game">✕ Close</button>
+          </div>
+        </div>
+        <div class="player-frame-wrap">
+          <iframe
+            id="player-iframe"
+            title="Playable game frame"
+            allow="autoplay; fullscreen; gamepad; clipboard-write"
+            loading="lazy"
+          ></iframe>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
