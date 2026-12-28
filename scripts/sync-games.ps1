@@ -1,11 +1,11 @@
 param(
-  [string]$GamesRoot = "C:\Users\dheen\Soul-DevPortal\games"
+  [string]$GamesRoot = (Split-Path -Parent (Split-Path -Parent $PSScriptRoot))
 )
 
 $ErrorActionPreference = "Stop"
 $arcadeRoot = Split-Path -Parent $PSScriptRoot
 $outGames = Join-Path $arcadeRoot "games"
-$outCovers = Join-Path $arcadeRoot "covers"
+$outCovers = Join-Path $arcadeRoot "assets\covers"
 New-Item -ItemType Directory -Force -Path $outGames, $outCovers | Out-Null
 
 $games = @(
@@ -46,4 +46,4 @@ foreach ($g in $games) {
     }
   }
 }
-Write-Host "All 16 games synced to $outGames"
+Write-Host "All 16 games synced into $outGames"

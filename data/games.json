@@ -5,7 +5,7 @@
     "description": "Run a cozy isometric donut bakery: four conveyor belts, six machines, twelve artisan recipes.",
     "genre": "Tycoon",
     "tags": ["tycoon", "idle-game", "canvas", "react", "typescript"],
-    "cover": "covers/artisan-donut-line.png",
+    "cover": "assets/covers/artisan-donut-line.png",
     "url": "https://dheena017.github.io/play-artisan-donut-line/",
     "accent": "#f59e0b"
   },
@@ -15,17 +15,17 @@
     "description": "Run a neon bubble tea factory: three belts, eight machines, twenty recipes and a night market festival.",
     "genre": "Tycoon",
     "tags": ["tycoon", "idle-game", "canvas", "react", "typescript"],
-    "cover": "covers/boba-belt-tycoon.png",
+    "cover": "assets/covers/boba-belt-tycoon.png",
     "url": "https://dheena017.github.io/play-boba-belt-tycoon/",
     "accent": "#ec4899"
   },
   {
     "slug": "cat-cafe-treat-works",
-    "title": "Cat Café Treat Works",
-    "description": "Run a cozy isometric cat café: three kitchen belts, eight machines, twenty gourmet treats and twelve cats to befriend.",
+    "title": "Cat CafÃ© Treat Works",
+    "description": "Run a cozy isometric cat cafÃ©: three kitchen belts, eight machines, twenty gourmet treats and twelve cats to befriend.",
     "genre": "Tycoon",
     "tags": ["tycoon", "idle-game", "canvas", "react", "typescript"],
-    "cover": "covers/cat-cafe-treat-works.png",
+    "cover": "assets/covers/cat-cafe-treat-works.png",
     "url": "https://dheena017.github.io/play-cat-cafe-treat-works/",
     "accent": "#fb923c"
   },
@@ -35,7 +35,7 @@
     "description": "Run a storybook chocolate factory: cacao tumbles down chutes, the chocolate river turns the wheel, and truffles whoosh through glass tubes to the boutique.",
     "genre": "Tycoon",
     "tags": ["tycoon", "idle-game", "canvas", "react", "typescript"],
-    "cover": "covers/chocolate-river-works.png",
+    "cover": "assets/covers/chocolate-river-works.png",
     "url": "https://dheena017.github.io/play-chocolate-river-works/",
     "accent": "#d97706"
   },
@@ -45,7 +45,7 @@
     "description": "Drill through four layers of earth, find eight relics and upgrade your rig.",
     "genre": "Action",
     "tags": ["action", "mining", "canvas", "react", "typescript"],
-    "cover": "covers/core-driller.png",
+    "cover": "assets/covers/core-driller.png",
     "url": "https://dheena017.github.io/play-core-driller/",
     "accent": "#f97316"
   },
@@ -55,7 +55,7 @@
     "description": "Search dark storage units, outbid rivals and rebuild a lost arcade, one machine at a time.",
     "genre": "Simulation",
     "tags": ["auction", "simulation", "canvas", "react", "typescript"],
-    "cover": "covers/foreclosed-arcade-hunter.png",
+    "cover": "assets/covers/foreclosed-arcade-hunter.png",
     "url": "https://dheena017.github.io/play-foreclosed-arcade-hunter/",
     "accent": "#a855f7"
   },
@@ -65,17 +65,17 @@
     "description": "Cut geodes, sort rare gems with an X-ray crane and build a jewelry mill that reaches orbit.",
     "genre": "Tycoon",
     "tags": ["tycoon", "idle-game", "canvas", "react", "typescript"],
-    "cover": "covers/gemstone-jewelry-mill.jpg",
+    "cover": "assets/covers/gemstone-jewelry-mill.jpg",
     "url": "https://dheena017.github.io/play-gemstone-jewelry-mill/",
     "accent": "#06b6d4"
   },
   {
     "slug": "goblin-vault",
     "title": "Goblin Vault Inc.",
-    "description": "Manage a torchlit underground dungeon—install synergistic traps, hire goblin crews, defeat invading heroes and bosses, collect relics, and prestige for Vault Gems.",
+    "description": "Manage a torchlit underground dungeonâ€”install synergistic traps, hire goblin crews, defeat invading heroes and bosses, collect relics, and prestige for Vault Gems.",
     "genre": "Tower Defense",
     "tags": ["tower-defense", "idle-game", "canvas", "react", "typescript"],
-    "cover": "covers/goblin-vault.jpg",
+    "cover": "assets/covers/goblin-vault.jpg",
     "url": "https://dheena017.github.io/play-goblin-vault/",
     "accent": "#eab308"
   },
@@ -85,7 +85,7 @@
     "description": "Transform an inherited family farm into a thriving agricultural countryside, restore a forgotten village, care for animals, craft goods, and explore twelve interconnected pixel-art regions.",
     "genre": "Farming Sim",
     "tags": ["farming-sim", "sandbox", "canvas", "react", "typescript"],
-    "cover": "covers/green-valley.png",
+    "cover": "assets/covers/green-valley.png",
     "url": "https://dheena017.github.io/play-green-valley/",
     "accent": "#22c55e"
   },
@@ -95,7 +95,7 @@
     "description": "A real-time strategy game for the browser in a painted wooden toy style, with Free World and Queen Meera story modes.",
     "genre": "Strategy",
     "tags": ["strategy", "canvas", "typescript", "vite"],
-    "cover": "covers/lacquer-kingdoms.svg",
+    "cover": "assets/covers/lacquer-kingdoms.svg",
     "url": "https://dheena017.github.io/play-lacquer-kingdoms/",
     "accent": "#ef4444"
   },
@@ -105,7 +105,7 @@
     "description": "Shake, weigh and listen to lost suitcases, then outbid five rivals for what is inside.",
     "genre": "Simulation",
     "tags": ["auction", "simulation", "react", "typescript"],
-    "cover": "covers/lost-luggage-auction.jpg",
+    "cover": "assets/covers/lost-luggage-auction.jpg",
     "url": "https://dheena017.github.io/play-lost-luggage-auction/",
     "accent": "#38bdf8"
   },
@@ -115,7 +115,7 @@
     "description": "Fast-paced HTML5 Canvas arcade dodge-and-collect starfighter game built with React, TypeScript, Vite, and Web Audio synthesis.",
     "genre": "Action",
     "tags": ["arcade", "action", "web-audio", "canvas", "react"],
-    "cover": "covers/neon-pulse.jpg",
+    "cover": "assets/covers/neon-pulse.jpg",
     "url": "https://dheena017.github.io/play-neon-pulse/",
     "accent": "#22d3ee"
   },
@@ -125,7 +125,7 @@
     "description": "Grow rice, run a 17-machine conveyor line, discover 25 recipes and build a rice empire that reaches space.",
     "genre": "Tycoon",
     "tags": ["tycoon", "idle-game", "canvas", "react", "typescript"],
-    "cover": "covers/rice-empire-tycoon.png",
+    "cover": "assets/covers/rice-empire-tycoon.png",
     "url": "https://dheena017.github.io/play-rice-empire-tycoon/",
     "accent": "#84cc16"
   },
@@ -135,7 +135,7 @@
     "description": "Grow 35 living terrariums along a winding greenhouse belt, from an empty jar to a wax-sealed miniature world.",
     "genre": "Tycoon",
     "tags": ["tycoon", "idle-game", "canvas", "react", "typescript"],
-    "cover": "covers/terrarium-bonsai-line.png",
+    "cover": "assets/covers/terrarium-bonsai-line.png",
     "url": "https://dheena017.github.io/play-terrarium-bonsai-line/",
     "accent": "#10b981"
   },
@@ -145,7 +145,7 @@
     "description": "Stack your tower floor by floor and hold it against thirty waves from both sides.",
     "genre": "Tower Defense",
     "tags": ["tower-defense", "strategy", "canvas", "react", "typescript"],
-    "cover": "covers/tower-stacker-defense.jpg",
+    "cover": "assets/covers/tower-stacker-defense.jpg",
     "url": "https://dheena017.github.io/play-tower-stacker-defense/",
     "accent": "#f43f5e"
   },
@@ -155,7 +155,7 @@
     "description": "Run a vinyl pressing factory on a giant turntable: eight machines, twenty records, five studios and a gala.",
     "genre": "Music",
     "tags": ["tycoon", "music", "web-audio", "canvas", "react"],
-    "cover": "covers/vinyl-record-press.png",
+    "cover": "assets/covers/vinyl-record-press.png",
     "url": "https://dheena017.github.io/play-vinyl-record-press/",
     "accent": "#8b5cf6"
   }
