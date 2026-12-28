@@ -37,17 +37,39 @@ Using Node.js:
 
 ```powershell
 cd C:\Users\dheen\Soul-DevPortal\games\games-arcade
-npx serve . -l 5500
+npm run dev
 ```
 
 Or using Python:
 
 ```powershell
 cd C:\Users\dheen\Soul-DevPortal\games\games-arcade
-python -m http.server 5500
+python -m http.server 5208
 ```
 
-Then open **`http://localhost:5500`** in your browser. *(Embedded iframes load the live `play-<slug>` GitHub Pages URLs automatically.)*
+Then open **`http://localhost:5208`** in your browser. *(Unique assigned port: **`5208`**; embedded iframes load the live `play-<slug>` GitHub Pages URLs automatically.)*
+
+### Unique Local Port Map
+
+| Project | Port | Strict |
+| :--- | :--- | :--- |
+| `Goblin-Vault` | `5191` | Yes |
+| `green-valley` | `5192` | Yes |
+| `neon-pulse` | `5193` | Yes |
+| `artisan-donut-line` | `5194` | Yes |
+| `cat-cafe-treat-works` | `5195` | Yes |
+| `boba-belt-tycoon` | `5196` | Yes |
+| `chocolate-river-works` | `5197` | Yes |
+| `rice-empire-tycoon` | `5198` | Yes |
+| `core-driller` | `5199` | Yes |
+| `foreclosed-arcade-hunter` | `5200` | Yes |
+| `lost-luggage-auction` | `5201` | Yes |
+| `tower-stacker-defense` | `5202` | Yes |
+| `gemstone-jewelry-mill` | `5204` | Yes |
+| `terrarium-bonsai-line` | `5205` | Yes |
+| `vinyl-record-press` | `5206` | Yes |
+| `lacquer-kingdoms` | `5207` *(reserved via launch config)* | Yes |
+| `games-arcade` | `5208` | Yes |
 
 ### Run an Individual Game Locally
 

@@ -1,0 +1,19 @@
+{
+  "name": "games-arcade",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Soul Games Arcade — Multi-page GitHub Pages hub for 16 free original browser games.",
+  "keywords": [
+    "arcade",
+    "games",
+    "github-pages",
+    "html5-game",
+    "web-game"
+  ],
+  "scripts": {
+    "dev": "npx serve . -l 5208",
+    "preview": "npx serve . -l 5208",
+    "generate:pages": "node scripts/generate-pages.mjs"
+  }
+}
