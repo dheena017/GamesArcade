@@ -1,10 +1,13 @@
 import {
   ALL_FILTER_LABEL,
   CATALOG_URL,
+  IFRAME_SLOW_HINT_MS,
+  LOADING_MESSAGES,
   MAX_VISIBLE_TAGS,
   PAGES_BASE_URL,
   PLAY_HASH_PATTERN,
   PLAY_HASH_PREFIX,
+  SKELETON_CARD_COUNT,
   SORT_MODES,
 } from './constants.js';
 
@@ -22,7 +25,7 @@ function resolveGameUrl(game) {
 
 /**
  * Controller class powering the Soul Games Arcade catalog,
- * search/filter/sort pipeline, deep-link routing, and live player modal.
+ * loading states, search/filter/sort pipeline, deep-link routing, and live player modal.
  */
 export class ArcadePortal {
   #games = [];
@@ -31,26 +34,36 @@ export class ArcadePortal {
   #activeFilter = ALL_FILTER_LABEL;
   #sortMode = SORT_MODES.FEATURED;
   #currentIndex = -1;
+  #slowLoadTimer = null;
+  #eventsBound = false;
   #elements;
 
   constructor(elements) {
     this.#elements = elements;
   }
 
-  /** Fetches the catalog JSON, binds listeners, and restores any deep link. */
+  /** Shows skeleton loaders, fetches the catalog JSON, binds listeners, and restores deep links. */
   async initialize() {
-    const response = await fetch(CATALOG_URL);
-    if (!response.ok) {
-      throw new Error(`Catalog request failed with status ${response.status}`);
-    }
-    this.#games = await response.json();
     this.#bindEvents();
-    this.#renderFilterPills();
-    this.#renderCatalog();
-    this.#syncFromHash();
+    this.#renderCatalogSkeletons();
+
+    try {
+      const response = await fetch(CATALOG_URL);
+      if (!response.ok) {
+        throw new Error(`Catalog request failed with status ${response.status}`);
+      }
+      this.#games = await response.json();
+      this.#elements.gamesGrid.setAttribute('aria-busy', 'false');
+      this.#renderFilterPills();
+      this.#renderCatalog();
+      this.#syncFromHash();
+    } catch (error) {
+      this.#renderCatalogError();
+      throw error;
+    }
   }
 
-  /** Opens a game in the live iframe theater modal by slug. */
+  /** Opens a game in the live iframe theater modal with an animated loading state. */
   openGameBySlug(slug) {
     const index = this.#games.findIndex((game) => game.slug === slug);
     if (index === -1) return;
@@ -62,10 +75,13 @@ export class ArcadePortal {
     this.#elements.playerTitle.textContent = game.title;
     this.#elements.playerGenre.textContent = game.genre;
     this.#elements.playerDot.style.background = game.accent;
+    this.#elements.playerLoader.style.setProperty('--loader-accent', game.accent);
     this.#elements.openTabLink.href = url;
-    this.#elements.iframe.src = url;
+
     this.#elements.modal.classList.remove('hidden');
     document.body.style.overflow = 'hidden';
+
+    this.#beginPlayerLoading(game.title, url);
 
     const targetHash = `${PLAY_HASH_PREFIX}${game.slug}`;
     if (location.hash !== targetHash) {
@@ -75,10 +91,14 @@ export class ArcadePortal {
 
   /** Closes the player modal and releases the loaded iframe. */
   closeGame() {
+    this.#clearSlowLoadTimer();
     if (document.fullscreenElement) {
       document.exitFullscreen().catch(() => {});
     }
+    this.#elements.iframe.classList.remove('is-loaded');
     this.#elements.iframe.src = 'about:blank';
+    this.#elements.playerLoader.classList.add('hidden');
+    this.#elements.playerLoader.classList.remove('is-fade-out');
     this.#elements.modal.classList.add('hidden');
     document.body.style.overflow = '';
     this.#currentIndex = -1;
@@ -90,11 +110,84 @@ export class ArcadePortal {
 
   /** Clears search and filter selections and restores the full catalog. */
   resetFilters() {
+    if (this.#games.length === 0) {
+      void this.initialize();
+      return;
+    }
     this.#query = '';
     this.#activeFilter = ALL_FILTER_LABEL;
     this.#elements.searchInput.value = '';
+    this.#elements.emptyTitle.textContent = 'No matching games found';
+    this.#elements.emptyCopy.textContent = 'Try a different search word or reset the active tag filter.';
+    this.#elements.emptyResetButton.textContent = 'Show all games';
     this.#renderFilterPills();
     this.#renderCatalog();
+  }
+
+  #renderCatalogSkeletons() {
+    this.#elements.resultsCount.textContent = LOADING_MESSAGES.CATALOG;
+    this.#elements.countBadge.textContent = 'Loading…';
+    this.#elements.gamesGrid.setAttribute('aria-busy', 'true');
+    this.#elements.emptyState.classList.add('hidden');
+    this.#elements.clearFiltersButton.classList.add('hidden');
+
+    const cardMarkup = `
+      <article class="game-card skeleton-card" aria-hidden="true">
+        <div class="skeleton-media skeleton-shimmer"></div>
+        <div class="card-body">
+          <div class="skeleton-line is-title skeleton-shimmer"></div>
+          <div class="skeleton-line skeleton-shimmer"></div>
+          <div class="skeleton-line is-short skeleton-shimmer"></div>
+          <div class="skeleton-tags">
+            <div class="skeleton-chip skeleton-shimmer"></div>
+            <div class="skeleton-chip skeleton-shimmer"></div>
+            <div class="skeleton-chip skeleton-shimmer"></div>
+          </div>
+          <div class="skeleton-button skeleton-shimmer"></div>
+        </div>
+      </article>
+    `;
+    this.#elements.gamesGrid.innerHTML = cardMarkup.repeat(SKELETON_CARD_COUNT);
+  }
+
+  #renderCatalogError() {
+    this.#elements.gamesGrid.setAttribute('aria-busy', 'false');
+    this.#elements.gamesGrid.innerHTML = '';
+    this.#elements.resultsCount.textContent = LOADING_MESSAGES.CATALOG_ERROR;
+    this.#elements.countBadge.textContent = 'Offline';
+    this.#elements.emptyTitle.textContent = 'Could not load games';
+    this.#elements.emptyCopy.textContent = LOADING_MESSAGES.CATALOG_ERROR;
+    this.#elements.emptyResetButton.textContent = 'Retry loading';
+    this.#elements.emptyState.classList.remove('hidden');
+  }
+
+  #beginPlayerLoading(title, url) {
+    this.#clearSlowLoadTimer();
+    this.#elements.iframe.classList.remove('is-loaded');
+    this.#elements.playerLoaderTitle.textContent = `Loading ${title}…`;
+    this.#elements.playerLoaderStatus.textContent = LOADING_MESSAGES.GAME_CONNECTING;
+    this.#elements.playerLoader.classList.remove('hidden', 'is-fade-out');
+
+    this.#elements.iframe.src = url;
+    this.#slowLoadTimer = window.setTimeout(() => {
+      if (!this.#elements.playerLoader.classList.contains('is-fade-out')) {
+        this.#elements.playerLoaderStatus.textContent = LOADING_MESSAGES.GAME_SLOW;
+      }
+    }, IFRAME_SLOW_HINT_MS);
+  }
+
+  #finishPlayerLoading() {
+    if (this.#currentIndex === -1) return;
+    this.#clearSlowLoadTimer();
+    this.#elements.iframe.classList.add('is-loaded');
+    this.#elements.playerLoader.classList.add('is-fade-out');
+  }
+
+  #clearSlowLoadTimer() {
+    if (this.#slowLoadTimer !== null) {
+      window.clearTimeout(this.#slowLoadTimer);
+      this.#slowLoadTimer = null;
+    }
   }
 
   #getFilterOptions() {
@@ -165,6 +258,7 @@ export class ArcadePortal {
       .map((game) => this.#buildGameCardMarkup(game))
       .join('');
 
+    this.#wireCardImages();
     this.#elements.gamesGrid.querySelectorAll('[data-slug]').forEach((node) => {
       node.addEventListener('click', () => this.openGameBySlug(node.dataset.slug));
       node.addEventListener('keydown', (event) => {
@@ -173,6 +267,28 @@ export class ArcadePortal {
           this.openGameBySlug(node.dataset.slug);
         }
       });
+    });
+  }
+
+  #wireCardImages() {
+    this.#elements.gamesGrid.querySelectorAll('.card-media img').forEach((img) => {
+      const container = img.closest('.card-media');
+      const markLoaded = () => {
+        img.classList.add('is-loaded');
+        container?.classList.remove('is-loading');
+      };
+      const markError = () => {
+        container?.classList.remove('is-loading');
+        container?.classList.add('is-error');
+      };
+
+      if (img.complete) {
+        if (img.naturalWidth > 0) markLoaded();
+        else markError();
+      } else {
+        img.addEventListener('load', markLoaded, { once: true });
+        img.addEventListener('error', markError, { once: true });
+      }
     });
   }
 
@@ -185,8 +301,8 @@ export class ArcadePortal {
 
     return `
       <article class="game-card" style="--card-accent: ${escapeHtml(game.accent)}; --card-accent-text: ${escapeHtml(game.accentText || '#0b0f19')}">
-        <div class="card-media" tabindex="0" role="button" aria-label="Play ${escapeHtml(game.title)}" data-slug="${escapeHtml(game.slug)}">
-          <img src="./${escapeHtml(game.cover)}" alt="${escapeHtml(game.title)} cover art" loading="lazy" />
+        <div class="card-media is-loading" tabindex="0" role="button" aria-label="Play ${escapeHtml(game.title)}" data-slug="${escapeHtml(game.slug)}">
+          <img src="./${escapeHtml(game.cover)}" alt="${escapeHtml(game.title)} cover art" loading="lazy" decoding="async" />
           <span class="card-genre-badge">${escapeHtml(game.genre)}</span>
           <div class="card-play-overlay">
             <span class="play-circle">▶ Play Now</span>
@@ -238,6 +354,9 @@ export class ArcadePortal {
   }
 
   #bindEvents() {
+    if (this.#eventsBound) return;
+    this.#eventsBound = true;
+
     this.#elements.searchInput.addEventListener('input', (event) => {
       this.#query = event.target.value;
       this.#renderCatalog();
@@ -252,13 +371,15 @@ export class ArcadePortal {
     this.#elements.emptyResetButton.addEventListener('click', () => this.resetFilters());
     this.#elements.randomGameButton.addEventListener('click', () => this.#launchRandomGame());
 
+    this.#elements.iframe.addEventListener('load', () => this.#finishPlayerLoading());
     this.#elements.backdrop.addEventListener('click', () => this.closeGame());
     this.#elements.closeButton.addEventListener('click', () => this.closeGame());
     this.#elements.prevButton.addEventListener('click', () => this.#stepGame(-1));
     this.#elements.nextButton.addEventListener('click', () => this.#stepGame(1));
     this.#elements.reloadButton.addEventListener('click', () => {
       if (this.#currentIndex !== -1) {
-        this.#elements.iframe.src = resolveGameUrl(this.#games[this.#currentIndex]);
+        const game = this.#games[this.#currentIndex];
+        this.#beginPlayerLoading(game.title, resolveGameUrl(game));
       }
     });
     this.#elements.fullscreenButton.addEventListener('click', () => this.#toggleFullscreen());

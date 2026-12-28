@@ -74,13 +74,13 @@
 
       <section aria-label="Game catalog">
         <div class="results-meta">
-          <span id="results-count">Showing 16 of 16 games</span>
+          <span id="results-count">Loading game catalog…</span>
           <button type="button" class="clear-btn hidden" id="clear-filters-btn">Clear filters</button>
         </div>
-        <div class="games-grid" id="games-grid"></div>
+        <div class="games-grid" id="games-grid" aria-busy="true"></div>
         <div class="empty-state hidden" id="empty-state">
-          <p class="empty-title">No matching games found</p>
-          <p class="empty-copy">Try a different search word or reset the active tag filter.</p>
+          <p class="empty-title" id="empty-title">No matching games found</p>
+          <p class="empty-copy" id="empty-copy">Try a different search word or reset the active tag filter.</p>
           <button type="button" class="btn btn-primary" id="empty-reset-btn">Show all games</button>
         </div>
       </section>
@@ -113,6 +113,11 @@
           </div>
         </div>
         <div class="player-frame-wrap">
+          <div class="player-loader hidden" id="player-loader" role="status" aria-live="polite">
+            <div class="loader-spinner" id="player-spinner" aria-hidden="true"></div>
+            <p class="loader-title" id="player-loader-title">Loading game…</p>
+            <p class="loader-status" id="player-loader-status">Connecting to game server…</p>
+          </div>
           <iframe
             id="player-iframe"
             title="Playable game frame"
