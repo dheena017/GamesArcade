@@ -6,7 +6,7 @@
     "genre": "Tycoon",
     "tags": ["tycoon", "idle-game", "canvas", "react", "typescript"],
     "cover": "assets/covers/artisan-donut-line.png",
-    "url": "https://dheena017.github.io/games-arcade/games/artisan-donut-line/",
+    "url": "https://dheena017.github.io/GamesArcade/games/artisan-donut-line/",
     "accent": "#fbbf24",
     "accentText": "#0b0f19"
   },
@@ -17,7 +17,7 @@
     "genre": "Tycoon",
     "tags": ["tycoon", "idle-game", "canvas", "react", "typescript"],
     "cover": "assets/covers/boba-belt-tycoon.png",
-    "url": "https://dheena017.github.io/games-arcade/games/boba-belt-tycoon/",
+    "url": "https://dheena017.github.io/GamesArcade/games/boba-belt-tycoon/",
     "accent": "#f472b6",
     "accentText": "#0b0f19"
   },
@@ -28,7 +28,7 @@
     "genre": "Tycoon",
     "tags": ["tycoon", "idle-game", "canvas", "react", "typescript"],
     "cover": "assets/covers/cat-cafe-treat-works.png",
-    "url": "https://dheena017.github.io/games-arcade/games/cat-cafe-treat-works/",
+    "url": "https://dheena017.github.io/GamesArcade/games/cat-cafe-treat-works/",
     "accent": "#fb923c",
     "accentText": "#0b0f19"
   },
@@ -39,7 +39,7 @@
     "genre": "Tycoon",
     "tags": ["tycoon", "idle-game", "canvas", "react", "typescript"],
     "cover": "assets/covers/chocolate-river-works.png",
-    "url": "https://dheena017.github.io/games-arcade/games/chocolate-river-works/",
+    "url": "https://dheena017.github.io/GamesArcade/games/chocolate-river-works/",
     "accent": "#d97706",
     "accentText": "#ffffff"
   },
@@ -50,7 +50,7 @@
     "genre": "Action",
     "tags": ["action", "mining", "canvas", "react", "typescript"],
     "cover": "assets/covers/core-driller.png",
-    "url": "https://dheena017.github.io/games-arcade/games/core-driller/",
+    "url": "https://dheena017.github.io/GamesArcade/games/core-driller/",
     "accent": "#f97316",
     "accentText": "#0b0f19"
   },
@@ -61,7 +61,7 @@
     "genre": "Simulation",
     "tags": ["auction", "simulation", "canvas", "react", "typescript"],
     "cover": "assets/covers/foreclosed-arcade-hunter.png",
-    "url": "https://dheena017.github.io/games-arcade/games/foreclosed-arcade-hunter/",
+    "url": "https://dheena017.github.io/GamesArcade/games/foreclosed-arcade-hunter/",
     "accent": "#a78bfa",
     "accentText": "#0b0f19"
   },
@@ -72,7 +72,7 @@
     "genre": "Tycoon",
     "tags": ["tycoon", "idle-game", "canvas", "react", "typescript"],
     "cover": "assets/covers/gemstone-jewelry-mill.jpg",
-    "url": "https://dheena017.github.io/games-arcade/games/gemstone-jewelry-mill/",
+    "url": "https://dheena017.github.io/GamesArcade/games/gemstone-jewelry-mill/",
     "accent": "#22d3ee",
     "accentText": "#0b0f19"
   },
@@ -83,7 +83,7 @@
     "genre": "Tower Defense",
     "tags": ["tower-defense", "idle-game", "canvas", "react", "typescript"],
     "cover": "assets/covers/goblin-vault.jpg",
-    "url": "https://dheena017.github.io/games-arcade/games/goblin-vault/",
+    "url": "https://dheena017.github.io/GamesArcade/games/goblin-vault/",
     "accent": "#eab308",
     "accentText": "#0b0f19"
   },
@@ -94,7 +94,7 @@
     "genre": "Farming Sim",
     "tags": ["farming-sim", "sandbox", "canvas", "react", "typescript"],
     "cover": "assets/covers/green-valley.png",
-    "url": "https://dheena017.github.io/games-arcade/games/green-valley/",
+    "url": "https://dheena017.github.io/GamesArcade/games/green-valley/",
     "accent": "#4ade80",
     "accentText": "#0b0f19"
   },
@@ -105,7 +105,7 @@
     "genre": "Strategy",
     "tags": ["strategy", "canvas", "typescript", "vite"],
     "cover": "assets/covers/lacquer-kingdoms.svg",
-    "url": "https://dheena017.github.io/games-arcade/games/lacquer-kingdoms/",
+    "url": "https://dheena017.github.io/GamesArcade/games/lacquer-kingdoms/",
     "accent": "#e11d48",
     "accentText": "#ffffff"
   },
@@ -116,7 +116,7 @@
     "genre": "Simulation",
     "tags": ["auction", "simulation", "react", "typescript"],
     "cover": "assets/covers/lost-luggage-auction.jpg",
-    "url": "https://dheena017.github.io/games-arcade/games/lost-luggage-auction/",
+    "url": "https://dheena017.github.io/GamesArcade/games/lost-luggage-auction/",
     "accent": "#38bdf8",
     "accentText": "#0b0f19"
   },
@@ -127,7 +127,7 @@
     "genre": "Action",
     "tags": ["arcade", "action", "web-audio", "canvas", "react"],
     "cover": "assets/covers/neon-pulse.jpg",
-    "url": "https://dheena017.github.io/games-arcade/games/neon-pulse/",
+    "url": "https://dheena017.github.io/GamesArcade/games/neon-pulse/",
     "accent": "#67e8f9",
     "accentText": "#0b0f19"
   },
@@ -138,7 +138,7 @@
     "genre": "Tycoon",
     "tags": ["tycoon", "idle-game", "canvas", "react", "typescript"],
     "cover": "assets/covers/rice-empire-tycoon.png",
-    "url": "https://dheena017.github.io/games-arcade/games/rice-empire-tycoon/",
+    "url": "https://dheena017.github.io/GamesArcade/games/rice-empire-tycoon/",
     "accent": "#a3e635",
     "accentText": "#0b0f19"
   },
@@ -149,7 +149,7 @@
     "genre": "Tycoon",
     "tags": ["tycoon", "idle-game", "canvas", "react", "typescript"],
     "cover": "assets/covers/terrarium-bonsai-line.png",
-    "url": "https://dheena017.github.io/games-arcade/games/terrarium-bonsai-line/",
+    "url": "https://dheena017.github.io/GamesArcade/games/terrarium-bonsai-line/",
     "accent": "#34d399",
     "accentText": "#0b0f19"
   },
@@ -160,7 +160,7 @@
     "genre": "Tower Defense",
     "tags": ["tower-defense", "strategy", "canvas", "react", "typescript"],
     "cover": "assets/covers/tower-stacker-defense.jpg",
-    "url": "https://dheena017.github.io/games-arcade/games/tower-stacker-defense/",
+    "url": "https://dheena017.github.io/GamesArcade/games/tower-stacker-defense/",
     "accent": "#fb7185",
     "accentText": "#0b0f19"
   },
@@ -171,7 +171,7 @@
     "genre": "Music",
     "tags": ["tycoon", "music", "web-audio", "canvas", "react"],
     "cover": "assets/covers/vinyl-record-press.png",
-    "url": "https://dheena017.github.io/games-arcade/games/vinyl-record-press/",
+    "url": "https://dheena017.github.io/GamesArcade/games/vinyl-record-press/",
     "accent": "#818cf8",
     "accentText": "#ffffff"
   }
